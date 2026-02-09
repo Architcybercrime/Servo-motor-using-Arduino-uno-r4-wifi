@@ -1,0 +1,25 @@
+
+#include <Arduino.h>
+#include <Servo.h>
+
+Servo myServo;
+#define SERVO_PIN 9
+const int SWEEP_DELAY_MS = 15;
+
+void setup() {
+    myServo.attach(SERVO_PIN);
+    Serial.begin(9600);
+}
+
+void loop() {
+    // forward sweep 0 -> 180
+    for (int pos = 0; pos <= 180; ++pos) {
+        myServo.write(pos);
+        delay(SWEEP_DELAY_MS);
+    }
+    // backward sweep 180 -> 0
+    for (int pos = 180; pos >= 0; --pos) {
+        myServo.write(pos);
+        delay(SWEEP_DELAY_MS);
+    }
+}
