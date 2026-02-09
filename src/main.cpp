@@ -17,7 +17,6 @@ void loop() {
         myServo.write(pos);
         delay(SWEEP_DELAY_MS);
     }
-    // backward sweep 180 -> 0
     for (int pos = 180; pos >= 0; --pos) {
         myServo.write(pos);
         delay(SWEEP_DELAY_MS);
