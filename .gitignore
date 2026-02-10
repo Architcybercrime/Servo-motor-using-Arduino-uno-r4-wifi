@@ -4,9 +4,6 @@
 .build/
 libdeps/
 *.pio
-*.elf
-*.bin
-*.hex
 
 # Build artifacts
 build/
