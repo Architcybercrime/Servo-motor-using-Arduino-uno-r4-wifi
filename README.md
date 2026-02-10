@@ -4,6 +4,8 @@ A small PlatformIO / Arduino project to control a servo motor using the Arduino 
 
 ![Screenshot](assets/screenshot.png)
 
+Repository: https://github.com/Architcybercrime/Servo-motor-using-Arduino-uno-r4-wifi
+
 ## Files
 - `platformio.ini` - PlatformIO configuration
 - `src/main.cpp` - Arduino sketch
@@ -17,7 +19,7 @@ A small PlatformIO / Arduino project to control a servo motor using the Arduino 
 2. Build and upload to the UNO R4 WiFi.
 
 ## Notes
-- Place your project screenshot at `assets/screenshot.png` (this README references it).
+- The project screenshot is included at `assets/screenshot.png`.
 
 ## License
-MIT
+This project is licensed under the MIT License - see the `LICENSE` file for details.

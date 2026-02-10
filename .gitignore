@@ -1,1 +1,33 @@
 .pio
+.pioenvs/
+.pio/
+.build/
+libdeps/
+*.pio
+*.elf
+*.bin
+*.hex
+
+# Build artifacts
+build/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Logs and OS files
+*.log
+Thumbs.db
+.DS_Store
+
+# Arduino specific
+*.elf
+*.hex
+*.bin
+
+# Misc
+.env
